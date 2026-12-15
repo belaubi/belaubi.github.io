@@ -1,255 +1,180 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bettina Birkner</title>
-    <style>
-        :root {
-            --yellow: #f5bf51;
-            --blue: #232b5c;
-        }
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1">
+            <title>Bettina Birkner</title>
+            <link rel="stylesheet" href="CSS/style.css">
+        </head>
 
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: var(--blue);
-            color: var(--yellow);
-            line-height: 1.6;
-        }
+        <body>
 
-        header {
-            background-color: var(--blue);
-            text-align: center;
-            padding: 60px 20px;
-        }
+            <header>
+                <img src="portrait.jpg" alt="Porträt von Bettina Birkner" class="portrait">
+                <h1>Bettina Laura Birkner</h1>
+                <p>I help good ideas travel</p>
+            </header>
 
-        header h1 {
-            color: var(--yellow);
-            font-size: 2.5rem;
-            margin: 0;
-        }
+            <section id="ueber-mich">
+                <h2>About</h2>
+                I always knew I would leave my small world. That pull took me from Zurich to Nairobi, Paris and now New
+                York.
+                Along the way, I led a community of 5,350 members and learned what makes people commit to a shared
+                cause. At NYU
+                Wagner, I added strategy and measurement, and now I help good ideas reach further.</p>
+            </section>
 
-        .portrait {
-            width: 200px;
-            height: 300px;
-            object-fit: cover;
-            object-position: center top;
-            margin-bottom: 20px;
-            border: 2px solid currentColor;
-        }
+            <section id="schwerpunkte">
+                <h2>Focus Areas</h2>
+                <div class="karten">
+                    <div class="karte">
+                        <h3>Pollinate</h3>
+                        <h4>Small moves, wide reach</h4>
+                        <p>An idea becomes lasting impact when knowledge, courage and the right people meet at the right
+                            moment.
+                            I
+                            look for that moment. As a board member, I oversaw a $5.5M annual budget and helped allocate
+                            a
+                            $500,000
+                            international aid fund. At NYU Wagner, I learned to measure what works, so impact becomes
+                            visible.
+                        </p>
+                    </div>
+                    <div class="karte">
+                        <h3>Dance</h3>
+                        <h4>Stories that move people to act</h4>
+                        <p>A good story has rhythm: it moves people, and then people move. As a child, I listened to
+                            audio
+                            stories
+                            for hours, and I can still recite some of them word for word. As a pastor, I spoke every
+                            week,
+                            bringing
+                            texts thousands of years old into rhythm with people's lives today, at weddings, baptisms
+                            and
+                            funerals.
+                            I'm a notorious question-asker, because every story I tell starts with listening.</p>
+                    </div>
+                    <div class="karte">
+                        <h3>Hive</h3>
+                        <h4>Teams where every role counts</h4>
+                        <p>Nothing fulfills me more than bringing two people together who make each other better. I
+                            believe
+                            lived
+                            diversity makes communities more resilient. Leading 5 staff and more than 50 volunteers, my
+                            job was
+                            to
+                            activate each person's gifts for the good of the whole. From an interfaith roundtable in
+                            Switzerland
+                            to
+                            a youth exchange with Tanzania, I build partnerships no one could build alone.</p>
+                    </div>
+                </div>
+                <div class="biene">
+                    <h3>Why the bee?</h3>
+                    <p>My best friend calls me Bee, and bees do what I love most.
+                        Pollinate: they carry what they find from flower to flower, and a whole landscape grows.
+                        Dance: when a bee finds something valuable, it dances to show the hive where to go.
+                        Hive: they build together, and every role counts.</p>
+                </div>
+            </section>
 
-        section,
-        footer {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
+            <section id="projekte">
+                <h2>Projects and Texts</h2>
+                <ul>
+                    <li><a href="https://belaubi.github.io/Sudoku/">Sudoku</a> – A playable Sudoku generator, built
+                        while
+                        learning Python and JavaScript</li>
 
-        h2 {
-            color: var(--yellow);
-        }
+                    <li>
+                        <a href="https://substack.com/@beelabee/p-223647608">ChatGPT, I have sinned</a>
+                        – Substack Post: A reflection on the ethical implications of AI
+                    <li>
+                        <a href="https://beelabee.substack.com/p/painpoints-of-cafe-owners-in-nyc">Painpoints of Café
+                            Owners in
+                            NYC</a>
+                        – Substack Post: Interview-based research for a fair-trade coffee wholesaler
+                    <li>
+                        <a href="https://beelabee.substack.com/p/er-konne-eine-ausnahme-machen">Er könne eine Ausnahme
+                            machen</a>
+                        – How a favor at the counter became a downgrade, and why that is politics (in German)
+                    </li>
+                    <strong>Chronic absenteeism in NYC schools</strong> – Datastory that explores the relationship
+                    between
+                    decline of chronic absenteeism and decline of students in NYC public schools
 
-        a {
-            color: var(--yellow);
-        }
+                    <div class='tableauPlaceholder' id='viz1796847488215' style='position: relative'><noscript><a
+                                href='#'><img
+                                    alt='Decline of chronic absentism AND Decline of students - What a coincidence?! '
+                                    src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D9&#47;D9WXDDTZ5&#47;1_rss.png'
+                                    style='border: none' /></a></noscript><object class='tableauViz'
+                            style='display:none;'>
+                            <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+                            <param name='embed_code_version' value='3' />
+                            <param name='path' value='shared&#47;D9WXDDTZ5' />
+                            <param name='toolbar' value='yes' />
+                            <param name='static_image'
+                                value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D9&#47;D9WXDDTZ5&#47;1.png' />
+                            <param name='animate_transition' value='yes' />
+                            <param name='display_static_image' value='yes' />
+                            <param name='display_spinner' value='yes' />
+                            <param name='display_overlay' value='yes' />
+                            <param name='display_count' value='yes' />
+                            <param name='language' value='de-DE' />
+                        </object></div>
+                    <script
+                        type='text/javascript'>                    var divElement = document.getElementById('viz1796847488215'); var vizElement = divElement.getElementsByTagName('object')[0]; vizElement.style.width = '100%'; vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px'; var scriptElement = document.createElement('script'); scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js'; vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+                    </li>
+                    </li>
+                </ul>
+            </section>
+            <section id="speaking">
+                <h2>Speaking</h2>
+                <ul>
+                    <li>
+                        <a href="https://open.spotify.com/episode/0z7M5MaC697IKMhxahYZLS">"…es ströme aber das
+                            Recht"</a>
+                        – A sermon on justice, based on Amos 5 (in German)
+                    </li>
+                    <li>
+                        <a href="https://open.spotify.com/episode/28acd9X5oHPzeYjDjRAHOo">"Jesus überschreitet
+                            Linien"</a>
+                        – On crossing social boundaries (in German)
+                    </li>
+                    <li>
+                        <a href="https://open.spotify.com/episode/6sAI966s2mU9uk8LKBwUnm">"Ruf nach Makedonien"</a>
+                        – On following a call across borders (in German)
+                    </li>
+                    <li>
+                        <a href="https://www.youtube.com/watch?v=4IaA-3ZJROQ">Just People Course for Youth</a>
+                        – A course session for young people, with the Swiss anti-poverty network StopArmut (in German)
+                    </li>
+                </ul>
+            </section>
 
-        .karten {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 20px;
-        }
+            <section id="sprachen">
+                <h2>Languages</h2>
+                <ul>
+                    <li>German – native</li>
+                    <li>English – fluent</li>
+                    <li>French – fluent</li>
+                    <li>Italian – intermediate</li>
+                    <li>Swahili – basic</li>
+                    <li>Arabic – basic</li>
+                    <li>Latin – reading proficiency</li>
+                    <li>Ancient Greek – reading proficiency</li>
+                    <li>Biblical Hebrew – reading proficiency</li>
+                </ul>
+            </section>
 
-        @media (min-width: 760px) {
-            .karten {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        #schwerpunkte {
-            max-width: 1100px;
-        }
-
-        .karte {
-            background-color: var(--yellow);
-            color: var(--blue);
-            padding: 20px;
-            display: grid;
-            grid-row: span 3;
-            grid-template-rows: subgrid;
-            row-gap: 0;
-        }
-
-        &>* {
-            margin: 0 0 12px;
-        }
-
-        .biene {
-            margin-top: 20px;
-            padding: 20px 30px;
-            border: 2px solid currentColor;
-        }
-
-        #projekte {
-            max-width: 900px;
-        }
-
-        footer {
-            border-top: 2px solid var(--yellow);
-        }
-    </style>
-</head>
-
-<body>
-
-    <header>
-        <img src="portrait.jpg" alt="Porträt von Bettina Birkner" class="portrait">
-        <h1>Bettina Laura Birkner</h1>
-        <p>I help good ideas travel</p>
-    </header>
-
-    <section id="ueber-mich">
-        <h2>About</h2>
-        I always knew I would leave my small world. That pull took me from Zurich to Nairobi, Paris and now New York.
-        Along the way, I led a community of 5,350 members and learned what makes people commit to a shared cause. At NYU
-        Wagner, I added strategy and measurement, and now I help good ideas reach further.</p>
-    </section>
-
-    <section id="schwerpunkte">
-        <h2>Focus Areas</h2>
-        <div class="karten">
-            <div class="karte">
-                <h3>Pollinate</h3>
-                <h4>Small moves, wide reach</h4>
-                <p>An idea becomes lasting impact when knowledge, courage and the right people meet at the right moment.
-                    I
-                    look for that moment. As a board member, I oversaw a $5.5M annual budget and helped allocate a
-                    $500,000
-                    international aid fund. At NYU Wagner, I learned to measure what works, so impact becomes visible.
+            <footer>
+                <h2>Contact</h2>
+                <p><a href="https://www.linkedin.com/in/bettina-birkner-8a8773179/">My Linkedin</a>
+                    |
+                    <a href="mailto:deine@adresse.com">blb7804@nyu.edu</a>
                 </p>
-            </div>
-            <div class="karte">
-                <h3>Dance</h3>
-                <h4>Stories that move people to act</h4>
-                <p>A good story has rhythm: it moves people, and then people move. As a child, I listened to audio
-                    stories
-                    for hours, and I can still recite some of them word for word. As a pastor, I spoke every week,
-                    bringing
-                    texts thousands of years old into rhythm with people's lives today, at weddings, baptisms and
-                    funerals.
-                    I'm a notorious question-asker, because every story I tell starts with listening.</p>
-            </div>
-            <div class="karte">
-                <h3>Hive</h3>
-                <h4>Teams where every role counts</h4>
-                <p>Nothing fulfills me more than bringing two people together who make each other better. I believe
-                    lived
-                    diversity makes communities more resilient. Leading 5 staff and more than 50 volunteers, my job was
-                    to
-                    activate each person's gifts for the good of the whole. From an interfaith roundtable in Switzerland
-                    to
-                    a youth exchange with Tanzania, I build partnerships no one could build alone.</p>
-            </div>
-        </div>
-        <div class="biene">
-            <h3>Why the bee?</h3>
-            <p>My best friend calls me Bee, and bees do what I love most.
-                Pollinate: they carry what they find from flower to flower, and a whole landscape grows.
-                Dance: when a bee finds something valuable, it dances to show the hive where to go.
-                Hive: they build together, and every role counts.</p>
-        </div>
-    </section>
+            </footer>
 
-    <section id="projekte">
-        <h2>Projects and Texts</h2>
-        <ul>
-            <li><a href="https://belaubi.github.io/Sudoku/">Sudoku</a> – A playable Sudoku generator, built while
-                learning Python and JavaScript</li>
-
-            <li>
-                <a href="https://substack.com/@beelabee/p-223647608">ChatGPT, I have sinned</a>
-                – Substack Post: A reflection on the ethical implications of AI
-            <li>
-                <a href="https://beelabee.substack.com/p/painpoints-of-cafe-owners-in-nyc">Painpoints of Café Owners in
-                    NYC</a>
-                – Substack Post: Interview-based research for a fair-trade coffee wholesaler
-            <li>
-                <a href="https://beelabee.substack.com/p/er-konne-eine-ausnahme-machen">Er könne eine Ausnahme
-                    machen</a>
-                – How a favor at the counter became a downgrade, and why that is politics (in German)
-            </li>
-            <strong>Chronic absenteeism in NYC schools</strong> – Datastory that explores the relationship between
-            decline of chronic absenteeism and decline of students in NYC public schools
-
-            <div class='tableauPlaceholder' id='viz1796847488215' style='position: relative'><noscript><a href='#'><img
-                            alt='Decline of chronic absentism AND Decline of students - What a coincidence?! '
-                            src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D9&#47;D9WXDDTZ5&#47;1_rss.png'
-                            style='border: none' /></a></noscript><object class='tableauViz' style='display:none;'>
-                    <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
-                    <param name='embed_code_version' value='3' />
-                    <param name='path' value='shared&#47;D9WXDDTZ5' />
-                    <param name='toolbar' value='yes' />
-                    <param name='static_image'
-                        value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;D9&#47;D9WXDDTZ5&#47;1.png' />
-                    <param name='animate_transition' value='yes' />
-                    <param name='display_static_image' value='yes' />
-                    <param name='display_spinner' value='yes' />
-                    <param name='display_overlay' value='yes' />
-                    <param name='display_count' value='yes' />
-                    <param name='language' value='de-DE' />
-                </object></div>
-            <script
-                type='text/javascript'>                    var divElement = document.getElementById('viz1796847488215'); var vizElement = divElement.getElementsByTagName('object')[0]; vizElement.style.width = '100%'; vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px'; var scriptElement = document.createElement('script'); scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js'; vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
-            </li>
-            </li>
-        </ul>
-    </section>
-    <section id="speaking">
-        <h2>Speaking</h2>
-        <ul>
-            <li>
-                <a href="https://open.spotify.com/episode/0z7M5MaC697IKMhxahYZLS">"…es ströme aber das Recht"</a>
-                – A sermon on justice, based on Amos 5 (in German)
-            </li>
-            <li>
-                <a href="https://open.spotify.com/episode/28acd9X5oHPzeYjDjRAHOo">"Jesus überschreitet Linien"</a>
-                – On crossing social boundaries (in German)
-            </li>
-            <li>
-                <a href="https://open.spotify.com/episode/6sAI966s2mU9uk8LKBwUnm">"Ruf nach Makedonien"</a>
-                – On following a call across borders (in German)
-            </li>
-            <li>
-                <a href="https://www.youtube.com/watch?v=4IaA-3ZJROQ">Just People Course for Youth</a>
-                – A course session for young people, with the Swiss anti-poverty network StopArmut (in German)
-            </li>
-        </ul>
-    </section>
-
-    <section id="sprachen">
-        <h2>Languages</h2>
-        <ul>
-            <li>German – native</li>
-            <li>English – fluent</li>
-            <li>French – fluent</li>
-            <li>Italian – intermediate</li>
-            <li>Swahili – basic</li>
-            <li>Arabic – basic</li>
-            <li>Latin – reading proficiency</li>
-            <li>Ancient Greek – reading proficiency</li>
-            <li>Biblical Hebrew – reading proficiency</li>
-        </ul>
-    </section>
-
-    <footer>
-        <h2>Contact</h2>
-        <p><a href="https://www.linkedin.com/in/bettina-birkner-8a8773179/">My Linkedin</a>
-            |
-            <a href="mailto:deine@adresse.com">blb7804@nyu.edu</a>
-        </p>
-    </footer>
-
-</body>
+        </body>
 
 </html>
